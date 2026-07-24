@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>QUIZ SOBRE ALGUMAS COISAS</h1>
+    </header>
+    <form>
+        <p id="paragrafo1">Qual linguagem de programação eu mais uso?</p>
+
+        <label for="java">
+            <input type="radio" id="java" name="linguagem" value="java">
+            Java
+        </label>
+
+        <label for="python">
+            <input type="radio" id="python" name="linguagem" value="python">
+            Python
+        </label>
+
+        <label for="ruby">
+            <input type="radio" id="ruby" name="linguagem" value="ruby">
+            Ruby
+        </label>
+    
+        <p id="paragrafo2">Qual das seguintes marcas e a mais cara?</p>
+
+        <label for="toy4fun">
+            <input type="radio" id="toy4fun" name="empresa" value="toy4fun">
+            Toy4Fun
+        </label>
+
+        <label for="tapstyle">
+            <input type="radio" id="tapstyle" name="empresa" value="tapstyle">
+            TapStyle
+        </label>
+
+        <label for="enerrojoyas">
+            <input type="radio" id="enerrojoyas" name="empresa" value="enerrojoyas">
+            EnerroJoyas
+        </label>
+
+        <p id="paragrafo3">Qual eu estou mais hypado?</p>
+
+        <label for="minecraft2">
+            <input type="radio" id="minecraft2" name="jogo" value="minecraft2">
+            Minecraft 2
+        </label>
+
+        <label for="fortnite2">
+            <input type="radio" id="fortnite2" name="jogo" value="fortnite2">
+            Fortnite 2
+        </label>
+
+        <label for="gta6">
+            <input type="radio" id="gta6" name="jogo" value="gta6">
+            Gta 6
+        </label>
+
+        <button id="botao" type="button" onclick="verificarRespostas()">Responder</button>
+        <button id="botao-jogar-novamente" type="button" onclick="jogarNovamente()" >Jogar novamente</button>
+    </form>
+
+    <p id="resultado"></p>
+
+    <footer>
+        <p>Aprendendo a criar sites web, <strong>todos os direitos reservados</strong></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
